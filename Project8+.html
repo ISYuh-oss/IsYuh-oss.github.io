@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>France Gallery</title>
+    <style>
+    .gallery {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+     gap: 10px;
+     padding: 20px;
+     color: #275BF5
+ }
+
+ .gallery-item {
+     overflow: hidden;
+ }
+ .gallery-item img {
+     width: 100%;
+     height: auto;
+     display: block;
+ }
+ .modal {
+     display: none;
+     position: fixed;
+     z-index: 1;
+     padding-top: 100px;
+     left: 0;
+     top: 0;
+     width: 100%;
+     height: 100%;
+     overflow: auto;
+     background-color: rgba(0, 0, 0, 0.9);
+ }
+ .modal-content {
+     margin: auto;
+     display: block;
+     max-width: 90%;
+     max-height: 90%;
+ }
+
+ .close {
+     position: absolute;
+     top: 15px;
+     right: 35px;
+     color: #f1f1f1;
+     font-size: 40px;
+     font-weight: bold;
+     transition: 0.3s;
+ }
+
+ .close:hover,
+ .close:focus {
+     color: #bbb;
+     text-decoration: none;
+     cursor: pointer;
+ }
+ function openModal(imageSrc) {
+    let modal = document.getElementById("myModal");
+    let modalImg = document.getElementById("modalImage");
+    modal.style.display = "block";
+    modalImg.src = imageSrc;
+}
+function closeModal() {
+    let modal = document.getElementById("myModal");
+    modal.style.display = "none";
+}
+</style>
+</head>
+<body>
+<!-- Heading Name -->
+    <div class="heading">
+        <h1>France Gallery</h1>
+    </div>
+    <!-- Image Gallery section all images in one div -->
+    <div class="gallery">
+        <div class="gallery-item">
+        <h2>Eiffel Tower</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/1500-eiffel-tower-from-ground-level-blue-sky.jpg"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/1500-eiffel-tower-from-ground-level-blue-sky.jpg')"
+                alt="Image 1">
+        </div>
+        <div class="gallery-item">
+        <h2>Louvre Museum</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/1500-louvre-pyramid-night-red-dress.jpg"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/1500-louvre-pyramid-night-red-dress.jpg')"
+                alt="Image 2">
+        </div>
+        <div class="gallery-item">
+        <h2>Versailles Palace</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/1500-versailles-hall-of-mirrors.jpg"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/1500-versailles-hall-of-mirrors.jpg')"
+                alt="Image 3">
+        </div>
+        <div class="gallery-item">
+        <h2>Paris's Latin Quarter Neighborhood</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/x800-latin-quarter-couple-walking.jpg.pagespeed.ic.mh7tGxg6lx.webp"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/x800-latin-quarter-couple-walking.jpg.pagespeed.ic.mh7tGxg6lx.webp')"
+                alt="Image 4">
+        </div>
+        <div class="gallery-item">
+        <h2>Seine River - Beaches, Cruises, & More</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/x800-seine-pont-royal-louvre.jpg.pagespeed.ic.dQuGS8RoRs.webp"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/x800-seine-pont-royal-louvre.jpg.pagespeed.ic.dQuGS8RoRs.webp')"
+                alt="Image 5">
+        </div>
+        <div class="gallery-item">
+        <h2>Montmarte and Sacré Coeur</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/x800-montmartre-maison-rose.jpg.pagespeed.ic.2BajLd3mh1.webp"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/x800-montmartre-maison-rose.jpg.pagespeed.ic.2BajLd3mh1.webp')"
+                alt="Image 6">
+        </div>
+        <div class="gallery-item">
+        <h2>Musée d'Orsay</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/x800-orsay-clock-laloux-4x3.jpg.pagespeed.ic.eshPP9BuN1.webp"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/x800-orsay-clock-laloux-4x3.jpg.pagespeed.ic.eshPP9BuN1.webp')"
+                alt="Image 7">
+        </div>
+        <div class="gallery-item">
+        <h2>Arc de Triomphe</h2>
+            <img src=
+"https://www.parisdiscoveryguide.com/image-files/x800-arc-de-triomphe-sunny-day.jpg.pagespeed.ic.-OmdCy_qNu.webp"
+                onclick="openModal(
+'https://www.parisdiscoveryguide.com/image-files/x800-arc-de-triomphe-sunny-day.jpg.pagespeed.ic.-OmdCy_qNu.webp')"
+                alt="Image 8">
+        </div>
+    </div>
+    <!-- Modal for Image Display -->
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+    <!-- JavaScript for Modal -->
+    <script>
+        function openModal(src) {
+            document.getElementById("modalImage").src = src;
+            document.getElementById("myModal").style.display = "block";
+        }
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

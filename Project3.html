@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css"> 
+<style>
+/* Styling the Body element */
+body {
+    background-color: #27F5DD;
+    font-family: Verdana;
+    text-align: center;
+}
+/* Styling the Form */
+form {
+    background-color: #fff;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.5);
+}
+/* Styling .form-control */
+.form-control {
+    text-align: left;
+    margin-bottom: 25px;
+}
+/* Styling .form-control label */
+.form-control label {
+    display: block;
+    margin-bottom: 10px;
+}
+/* Styling .form-control input, select, textarea */
+.form-control input,
+.form-control select,
+.form-control textarea {
+    border: 1px solid #777;
+    border-radius: 2px;
+    font-family: inherit;
+    padding: 10px;
+    display: block;
+    width: 95%;
+}
+/* Styling Radio button and Checkbox */
+.form-control input[type="radio"],
+.form-control input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+}
+/* Styling Button */
+button {
+    background-color: #05c46b;
+    border: 1px solid #777;
+    border-radius: 2px;
+    font-family: inherit;
+    font-size: 21px;
+    display: block;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+    <h1>Gaming Survey Form</h1>
+    <!-- Create Form -->
+    <form id="form">
+        <!-- Details -->
+        <div class="form-control">
+            <label for="name" id="label-name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+        <div class="form-control">
+            <label for="email" id="label-email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+        </div>
+        <div class="form-control">
+            <label for="age" id="label-age">Age</label>
+            <input type="text" id="age" placeholder="Enter your age" />
+        </div>
+        <div class="form-control">
+            <label for="role" id="label-role">Which platform do you use to play games the most?</label>
+            <select name="role" id="role">
+                <option value="playstation">Playstation</option>
+                <option value="nintendo switch/2">Nintendo Switch/2</option>
+                <option value="xbox">Xbox</option>
+                <option value="pc">PC</option>
+                <option value="mobile">Mobile</option>
+            </select>
+        </div>
+        <div class="form-control">
+            <label>Would you recommend your chosen platform to a friend?</label>
+            <label for="recommed-1">
+                <input type="radio" id="recommed-1" name="recommed">Yes
+            </label>
+            <label for="recommed-2">
+                <input type="radio" id="recommed-2" name="recommed">No
+            </label>
+            <label for="recommed-3">
+                <input type="radio" id="recommed-3" name="recommed">Maybe
+            </label>
+        </div>
+        <div class="form-control">
+            <label>What appeals to you the most in gaming?</label>
+            <label for="recommed-1">
+                <input type="radio" id="recommed-1" name="recommed">Graphics
+            </label>
+            <label for="recommed-2">
+                <input type="radio" id="recommed-2" name="recommed">Gameplay
+            </label>
+            <label for="recommed-3">
+                <input type="radio" id="recommed-3" name="recommed">Difficulty
+            </label>
+            <label for="recommed-3">
+                <input type="radio" id="recommed-3" name="recommed">Story
+            </label>
+            <label for="recommed-3">
+                <input type="radio" id="recommed-3" name="recommed">World Building
+            </label>
+            <label for="recommed-3">
+                <input type="radio" id="recommed-3" name="recommed">Enjoying Yourself
+            </label>
+        </div>
+        <div class="form-control">
+            <label for="comment">Optional: Write why you chose your answers.</label>
+            <textarea name="comment" id="comment" placeholder="Enter your comment here"></textarea>
+        </div>
+        <!-- Submit Button -->
+        <button type="submit" value="submit">Submit</button>
+    </form>
+</body>
+</html>

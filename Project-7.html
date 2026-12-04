@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>The Beatles Music Site 2026</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    .gallery {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+     gap: 10px;
+     padding: 20px;
+     color: #B0766B;
+ }
+ .gallery-item {
+     overflow: hidden;
+ }
+ .gallery-item img {
+     width: 100%;
+     height: auto;
+     display: block;
+ }
+ .modal {
+     display: none;
+     position: fixed;
+     z-index: 1;
+     padding-top: 100px;
+     left: 0;
+     top: 0;
+     width: 100%;
+     height: 100%;
+     overflow: auto;
+     background-color: rgba(0, 1, 0, 0.9);
+ }
+ .modal-content {
+     margin: auto;
+     display: block;
+     max-width: 90%;
+     max-height: 90%;
+ }
+
+ .close {
+     position: absolute;
+     top: 15px;
+     right: 35px;
+     color: #F7BBB0;
+     font-size: 40px;
+     font-weight: bold;
+     transition: 0.3s;
+ }
+
+ .close:hover,
+ .close:focus {
+     color: #bbb;
+     text-decoration: none;
+     cursor: pointer;
+ }
+ function openModal(imageSrc) {
+    let modal = document.getElementById("myModal");
+    let modalImg = document.getElementById("modalImage");
+    modal.style.display = "block";
+    modalImg.src = imageSrc;
+}
+function closeModal() {
+    let modal = document.getElementById("myModal");
+    modal.style.display = "none";
+}
+</style>
+</head>
+<body>
+   <!-- Heading Name -->
+    <div class="heading">
+        <h1>The Beatles Music Site 2026</h1>
+        <h2>Weekly Stock</h2>
+    </div>
+    <!-- Image Gallery section all images in one div -->
+    
+    <div class="gallery">
+        <div class="gallery-item">
+        <h2>Hey Jude (1968)</h2>
+    <h3>$10.99</h3>
+            <img src=
+"https://i.scdn.co/image/ab67616d0000b273bf96cecb47be49ab7c85589f"
+                onclick="openModal(
+'https://i.scdn.co/image/ab67616d0000b273bf96cecb47be49ab7c85589f')"
+                alt="Image 1">
+                <audio controls>
+  <source src="HeyJude.ogg" type="audio/ogg">
+  <source src="HeyJude.mp3" type="audio/mpeg">
+
+</audio>
+        </div>
+        
+        <div class="gallery-item">
+        <h2>Let It Be (1970)</h2>
+    <h3>$12.99</h3>
+            <img src=
+"https://m.media-amazon.com/images/M/MV5BZDVmYTgxZmUtNGIyMy00OWIwLTkxY2YtMWMyMzc0Yzc1NDEyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                onclick="openModal(
+'https://m.media-amazon.com/images/M/MV5BZDVmYTgxZmUtNGIyMy00OWIwLTkxY2YtMWMyMzc0Yzc1NDEyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg')"
+                alt="Image 2">
+        </div>
+
+        <div class="gallery-item">
+        <h2>Here Comes the Sun (1969)</h2>
+    <h3>$11.99</h3>
+            <img src=
+"https://bipubunny.com/wp-content/uploads/2023/10/Here-Comes-the-Sun-The-Beatles.jpg"
+                onclick="openModal(
+'https://bipubunny.com/wp-content/uploads/2023/10/Here-Comes-the-Sun-The-Beatles.jpg')"
+                alt="Image 3">
+        </div>
+        <div class="gallery-item">
+        <h2>Yesterday (1965)</h2>
+    <h3>$14.99</h3>
+            <img src=
+"https://upload.wikimedia.org/wikipedia/en/e/e5/Beatles-singles-yesterday.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                onclick="openModal(
+'https://upload.wikimedia.org/wikipedia/en/e/e5/Beatles-singles-yesterday.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original')"
+                alt="Image 4">
+        </div>
+        <div class="gallery-item">
+        <h2>Come Togehter (1969)</h2>
+    <h3>$9.99</h3>
+            <img src=
+"https://i.scdn.co/image/ab67616d0000b27307469917e78c8b3cdbc79875"
+                onclick="openModal(
+'https://i.scdn.co/image/ab67616d0000b27307469917e78c8b3cdbc79875')"
+                alt="Image 5">
+        </div>
+        <div class="gallery-item">
+        <h2>In My Life (1965)</h2>
+    <h3>$8.99</h3>
+            <img src=
+"https://upload.wikimedia.org/wikipedia/en/c/c1/In_My_Life_-_The_Beatles.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                onclick="openModal(
+'https://upload.wikimedia.org/wikipedia/en/c/c1/In_My_Life_-_The_Beatles.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original')"
+                alt="Image 6">
+        </div>
+        <div class="gallery-item">
+        <h2>Please Please Me (1963)</h2>
+    <h3>$9.99</h3>
+            <img src=
+"https://upload.wikimedia.org/wikipedia/en/2/2e/Please_Please_Me.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                onclick="openModal(
+'https://upload.wikimedia.org/wikipedia/en/2/2e/Please_Please_Me.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original')"
+                alt="Image 7">
+        </div>
+        <div class="gallery-item">
+        <h2>Rubber Soul (1965)</h2>
+    <h3>$8.99</h3>
+            <img src=
+"https://upload.wikimedia.org/wikipedia/en/5/5b/Rubber_Soul.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                onclick="openModal(
+'https://upload.wikimedia.org/wikipedia/en/5/5b/Rubber_Soul.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original')"
+                alt="Image 8">
+        </div>
+    </div>
+    <!-- Modal for Image Display -->
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+    <!-- JavaScript for Modal -->
+    <script>
+        function openModal(src) {
+            document.getElementById("modalImage").src = src;
+            document.getElementById("myModal").style.display = "block";
+        }
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

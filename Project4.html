@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Arial, sans-serif;
+            line-height: 2.0;
+        }
+
+        /* Shared Parallax Style */
+        .parallax {
+            height: 600px;
+            background-image: url("https://i.pinimg.com/originals/6d/bc/37/6dbc37fd6456d8f08f26b3e5bc9f2538.gif");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 90px;
+        }
+         .parallax h1 {
+            background: rgba(0, 5, 0, 0.8);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            letter-spacing: 2px;
+            font-size: 90px;
+        }
+
+        .parallax h2 {
+            background: rgba(0, 5, 0, 0.8);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            letter-spacing: 2px;
+            font-size: 90px;
+        }
+
+        .content {
+            padding: 50px;
+            background: #121;
+            color: white;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        .content p {
+            max-width: 1000px;
+            margin: auto;
+            font-size: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .parallax {
+                background-attachment: scroll;
+                height: 400px;
+            }
+
+            .parallax h2 {
+                font-size: 30px;
+            }
+
+            .content {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="parallax">
+        <h2>IAN</h2>
+    </section>
+
+    <!-- About -->
+    <section class="content">
+        <p>
+            Thank you for visiting my website. My programming journey began in 2023 before starting
+            Game Development. I enjoy making game projects, building 3D models for games or general use,
+            and creating art in different forms.
+
+            <br><br>
+
+            <strong>Languages:</strong> C, C++, HTML, Python, JavaScript
+
+            <br>
+
+            <strong>Skills:</strong> Problem Solving, Discipline,
+            Perseverance, Leadership, 3D Modeling
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section class="parallax">
+        <h1>PROJECTS</h1>
+    </section>
+
+    <section class="HTML content">
+        <p>
+            Survey Form • Tribute Page
+        </p>
+    </section>
+
+    <!-- Achievements -->
+    <section class="parallax">
+        <h2>ACHIEVEMENTS</h2>
+    </section>
+
+    <section class="content">
+        <p>
+            Graduate of Northern Burlington Regional High School 
+        </p>
+    </section>
+
+</body>
+
+</html>
